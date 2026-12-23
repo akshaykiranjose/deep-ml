@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-23T07:51:03.653Z",
+  "items": {
+    "math:825": {
+      "kind": "math",
+      "id": "825",
+      "title": "Why Latent Diffusion Leaves Pixel Space: Perceptual Compression, Then Diffusion",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/825",
+      "path": "math/0825-why-latent-diffusion-leaves-pixel-space-perceptual-compression-then-diffusion",
+      "first_solved_at": "2026-12-23T07:51:00.241Z",
+      "last_pushed_at": "2026-12-23T07:51:00.241Z"
+    }
+  }
+}
