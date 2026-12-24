@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:27:33.709Z",
+  "generated_at": "2026-12-24T05:45:28.948Z",
   "items": {
     "math:825": {
       "kind": "math",
@@ -37,6 +37,19 @@
       "last_pushed_at": "2026-12-23T11:27:33.393Z",
       "language": "python",
       "lines": 40
+    },
+    "problem:420": {
+      "kind": "problem",
+      "id": "420",
+      "title": "Latent Space Patchification for Diffusion Transformers",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/420",
+      "path": "problems/0420-latent-space-patchification-for-diffusion-transformers",
+      "first_solved_at": "2026-12-24T05:45:29.973Z",
+      "last_pushed_at": "2026-12-24T05:45:29.973Z",
+      "language": "python",
+      "lines": 37
     }
   }
 }
